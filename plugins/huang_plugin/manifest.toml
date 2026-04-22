@@ -1,0 +1,9 @@
+name = "stopEH_plugin"
+version = "1.5.0"
+main = "plugin.py"
+author = "YangLuoNou"
+description = "阻止EH的刷屏行为"
+entry_class = "stopEHPlugin"
+pip_dependencies = []
+
+[dependencies]

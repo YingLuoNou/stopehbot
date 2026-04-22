@@ -1,0 +1,18 @@
+bot_uin: '3140492272'
+root: '2745811259'
+debug: false
+adapters:
+- type: napcat
+  platform: qq
+  enabled: true
+  config:
+    ws_uri: ws://localhost:3001
+    ws_token: W99zpUPAq4BPNJNM
+    webui_uri: http://localhost:6099
+    webui_token: napcat_webui
+    enable_webui: true
+plugin:
+  plugins_dir: plugins
+  load_plugin: true
+  plugin_whitelist: []
+  plugin_blacklist: []

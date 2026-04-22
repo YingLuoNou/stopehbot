@@ -1,0 +1,56 @@
+[2026-04-15 20:43:55.965] INFO     BotClient 'ncatbot/app/client.py:115' ➜ 从配置创建适配器: type=napcat, platform=qq
+[2026-04-15 20:43:55.967] INFO     BotClient 'ncatbot/app/client.py:293' ➜ 正在启动 Adapter: napcat (platform=qq)
+[2026-04-15 20:44:00.032] INFO     NapCatLauncher 'ncatbot/adapter/napcat/setup/launcher.py:195' ➜ 账号验证通过 (QQ 3140492272)
+[2026-04-15 20:44:02.061] INFO     NapCatWebSocket 'ncatbot/adapter/napcat/connection/websocket.py:47' ➜ WebSocket 已连接
+[2026-04-15 20:44:02.062] INFO     BotAPIClient 'ncatbot/api/client.py:45' ➜ 注册平台 API: misc
+[2026-04-15 20:44:02.062] INFO     BotAPIClient 'ncatbot/api/client.py:45' ➜ 注册平台 API: qq
+[2026-04-15 20:44:02.062] INFO     BotClient 'ncatbot/app/client.py:328' ➜ BotAPIClient 已就绪（平台: ['misc', 'qq']）
+[2026-04-15 20:44:02.068] INFO     BotClient 'ncatbot/app/client.py:261' ➜ 已启动 1 个适配器的事件监听
+[2026-04-15 20:44:02.069] INFO     RBAC 'ncatbot/service/builtin/rbac/service.py:81' ➜ RBAC 数据已从 data\rbac.json 加载
+[2026-04-15 20:44:02.069] INFO     RBAC 'ncatbot/service/builtin/rbac/service.py:86' ➜ RBAC 服务已加载
+[2026-04-15 20:44:02.069] INFO     FileWatcher 'ncatbot/service/builtin/file_watcher/service.py:136' ➜ 已自动监听全局配置文件: G:\huang\Desktop\Projects\ncatbot\config.yaml
+[2026-04-15 20:44:02.070] INFO     TimeTaskService 'ncatbot/service/builtin/schedule/service.py:63' ➜ 定时任务服务已启动
+[2026-04-15 20:44:02.071] INFO     DispatchFilter 'ncatbot/service/builtin/dispatch_filter/service.py:55' ➜ 分发过滤服务已加载，共 0 条规则
+[2026-04-15 20:44:02.076] INFO     SystemManager 'ncatbot/plugin/builtin/system_manager/main.py:59' ➜ 系统管理插件已加载
+[2026-04-15 20:44:02.076] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:381' ➜ 内置插件加载成功: _system_manager v1.0.0
+[2026-04-15 20:44:02.185] INFO     BotClient 'ncatbot/app/client.py:115' ➜ 从配置创建适配器: type=napcat, platform=qq
+[2026-04-15 20:44:02.419] INFO     stopEH_plugin 'plugin.py:88' ➜ [图库加载] ✅ 成功加载目标图片指纹: badimg.jpg -> aba9d5e0c0dcc6d4
+[2026-04-15 20:44:02.432] INFO     stopEH_plugin 'plugin.py:88' ➜ [图库加载] ✅ 成功加载目标图片指纹: badimg4.png -> cac9ab07c4741fd2
+[2026-04-15 20:44:02.440] INFO     stopEH_plugin 'plugin.py:88' ➜ [图库加载] ✅ 成功加载目标图片指纹: badimg2.png -> ea8590c396dab83d
+[2026-04-15 20:44:02.443] INFO     stopEH_plugin 'plugin.py:88' ➜ [图库加载] ✅ 成功加载目标图片指纹: badimg5.png -> ffaadeea81918284
+[2026-04-15 20:44:02.449] INFO     stopEH_plugin 'plugin.py:88' ➜ [图库加载] ✅ 成功加载目标图片指纹: badimg3.png -> 8a15a9a2aed19ebc
+[2026-04-15 20:44:02.450] INFO     stopEH_plugin 'plugin.py:92' ➜ stopEH_plugin v1.5.0 已加载，监控功能就绪！(共加载 5 张特征图)
+[2026-04-15 20:44:02.450] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:199' ➜ 插件加载成功: stopEH_plugin v1.5.0
+[2026-04-15 20:44:02.451] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:107' ➜ 已加载 1/1 个插件
+[2026-04-15 20:44:02.451] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:308' ➜ 热重载已启动
+[2026-04-15 20:44:02.452] INFO     BotClient 'ncatbot/app/client.py:238' ➜ Bot 已就绪（1 个适配器）
+[2026-04-15 20:48:31.345] INFO     NapCatAdapter 'ncatbot/adapter/napcat/connection/protocol.py:79' ➜ 收到事件 message: {"time":1776257305,"self_id":"3140492272","post_type":"message","platform":"qq","message_type":"group","sub_type":"normal","message_id":"474825338","user_id":"1329893537","message":[{"type":"image","data":{"file":"491C2D6B310B079695D070C35AA567F7.png","url":"https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhSVLH8HkAZECI5YVyNOvKWceJ9X4Bj73QMg_woogL6ejfLvkwMyBHByb2RQgL2jAVoQXIKYEAWiNrKrKa1KAEmBRnoCez-CAQJuag&rkey=CAESMMZpTzADTtHKt8LU-TlvPCSInYRw7R10MSxumbJyE8x4O6b4HkxDPGjSR2nm28Q7rQ","file_size":61179,"sub_type":1,"summary":"[动画表情]"}}],"raw_message":"[CQ:image,summary=&#91;动画表情&#93;,file=491C2D6B310B079695D070C35AA567F7.png,sub_type=1,url=https://multimedia.nt.qq.com.cn/download?appid=1407&amp;fileid=EhSVLH8HkAZECI5YVyNOvKWceJ9X4Bj73QMg_woogL6ejfLvkwMyBHByb2RQgL2jAVoQXIKYEAWiNrKrKa1KAEmBRnoCez-CAQJuag&amp;rkey=CAESMMZpTzADTtHKt8LU-TlvPCSInYRw7R10MSxumbJyE8x4O6b4HkxDPGjSR2nm28Q7rQ,file_size=61179]","sender":{"user_id":"1329893537","nickname":"格里高利","sex":"unknown","age":0,"card":"","area":null,"level":null,"role":"member","title":null},"font":14,"group_id":"1017571519","anonymous":null,"message_seq":474825338,"real_id":"474825338","real_seq":"13104","message_format":"array","group_name":"*"}
+[2026-04-15 20:48:31.347] INFO     stopEH_plugin 'plugin.py:130' ➜ [调试] 收到群 1017571519 成员 1329893537 消息: [CQ:image,summary=&#91;动画表情&#93;,file=491C2D6B310B079695D070C35AA567F7.png,sub_type=1,url=https://multimedia.nt.qq.com.cn/download?appid=1407&amp;fileid=EhSVLH8HkAZECI5YVyNOvKWceJ9X4Bj73QMg_woogL6ejfLvkwMyBHByb2RQgL2jAVoQXIKYEAWiNrKrKa1KAEmBRnoCez-CAQJuag&amp;rkey=CAESMMZpTzADTtHKt8LU-TlvPCSInYRw7R10MSxumbJyE8x4O6b4HkxDPGjSR2nm28Q7rQ,file_size=61179]
+[2026-04-15 20:48:31.347] INFO     stopEH_plugin 'plugin.py:137' ➜ [调试] -> 群号(及目标成员)匹配成功，开始检测违规内容...
+[2026-04-15 20:48:31.347] INFO     stopEH_plugin 'plugin.py:182' ➜ [调试] -> 发现包含图片的 CQ 码，开始使用正则提取 URL...
+[2026-04-15 20:48:31.347] INFO     stopEH_plugin 'plugin.py:189' ➜ [调试] -> 成功提取图片 URL: https://multimedia.nt.qq.com.cn/download?appid=1407&fileid=EhSVLH8HkAZECI5YVyNOv...
+[2026-04-15 20:48:31.348] INFO     stopEH_plugin 'plugin.py:190' ➜ [调试] -> 正在请求腾讯服务器下载该图片...
+[2026-04-15 20:48:31.742] INFO     stopEH_plugin 'plugin.py:195' ➜ [调试] -> 下载计算完成！提取到当前图片哈希: aba9d5e0c0dcc6d4
+[2026-04-15 20:48:31.742] INFO     stopEH_plugin 'plugin.py:225' ➜ [调试] -> 开始与本地图库进行哈希比对...
+[2026-04-15 20:48:31.743] INFO     stopEH_plugin 'plugin.py:231' ➜ [调试] -> 正在比对库中图 [badimg.jpg] (哈希: aba9d5e0c0dcc6d4) | 差异度 = 0 (触发阈值: 16)
+[2026-04-15 20:48:31.743] INFO     stopEH_plugin 'plugin.py:236' ➜ [调试] -> 🎯 触发警告：图片差异度达标，认定为违规图片！
+[2026-04-15 20:48:31.743] INFO     stopEH_plugin 'plugin.py:246' ➜ [调试] -> 🚨 准备执行制裁！原因：图片相似度命中 (匹配到库中 badimg.jpg, 差异度 0)
+[2026-04-15 20:48:32.097] INFO     stopEH_plugin 'plugin.py:249' ➜ [调试] -> ✅ 撤回 API 调用成功
+[2026-04-15 20:48:32.222] INFO     NapCatAdapter 'ncatbot/adapter/napcat/connection/protocol.py:79' ➜ 收到事件 notice: {"time":1776257312,"self_id":"3140492272","post_type":"notice","platform":"qq","notice_type":"group_recall","sub_type":null,"group_id":"1017571519","user_id":"1329893537","operator_id":"3140492272","message_id":"474825338"}
+[2026-04-15 20:48:32.378] INFO     stopEH_plugin 'plugin.py:256' ➜ [调试] -> ✅ 禁言 API 调用成功 (时长: 20 秒)
+[2026-04-15 20:48:32.509] INFO     NapCatAdapter 'ncatbot/adapter/napcat/connection/protocol.py:79' ➜ 收到事件 notice: {"time":1776257312,"self_id":"3140492272","post_type":"notice","platform":"qq","notice_type":"group_ban","sub_type":"ban","group_id":"1017571519","user_id":"1329893537","operator_id":"3140492272","duration":20}
+[2026-04-15 20:48:58.913] INFO     BotClient 'ncatbot/app/client.py:243' ➜ Bot 被取消
+[2026-04-15 20:48:58.913] INFO     BotClient 'ncatbot/app/client.py:183' ➜ 正在关闭…
+[2026-04-15 20:48:58.914] INFO     NapCatWebSocket 'ncatbot/adapter/napcat/connection/websocket.py:55' ➜ WebSocket 连接已关闭
+[2026-04-15 20:48:58.914] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:319' ➜ 热重载已停止
+[2026-04-15 20:48:58.915] INFO     stopEH_plugin 'plugin.py:95' ➜ stopEH_plugin 已卸载
+[2026-04-15 20:48:58.916] INFO     HandlerDispatcher 'ncatbot/core/registry/dispatcher.py:188' ➜ revoke_plugin(stopEH_plugin): 移除 1 个 handler
+[2026-04-15 20:48:58.917] INFO     ModuleImporter 'ncatbot/plugin/loader/importer.py:139' ➜ 已卸载模块 stopEH_plugin (共 2 个)
+[2026-04-15 20:48:58.917] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:232' ➜ 插件已卸载: stopEH_plugin
+[2026-04-15 20:48:58.917] INFO     SystemManager 'ncatbot/plugin/builtin/system_manager/main.py:69' ➜ 系统管理插件已关闭
+[2026-04-15 20:48:58.918] INFO     HandlerDispatcher 'ncatbot/core/registry/dispatcher.py:188' ➜ revoke_plugin(_system_manager): 移除 9 个 handler
+[2026-04-15 20:48:58.919] INFO     PluginLoader 'ncatbot/plugin/loader/core.py:232' ➜ 插件已卸载: _system_manager
+[2026-04-15 20:48:58.919] INFO     RBAC 'ncatbot/service/builtin/rbac/service.py:91' ➜ RBAC 服务已关闭
+[2026-04-15 20:48:58.920] INFO     TimeTaskService 'ncatbot/service/builtin/schedule/service.py:74' ➜ 定时任务服务已停止
+[2026-04-15 20:48:58.920] INFO     DispatchFilter 'ncatbot/service/builtin/dispatch_filter/service.py:63' ➜ 分发过滤服务已关闭
+[2026-04-15 20:48:58.921] INFO     BotClient 'ncatbot/app/client.py:231' ➜ 已关闭
